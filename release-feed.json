@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "releases": [
+    {
+      "version": "2.0.0",
+      "displayVersion": "Version 2",
+      "publishedAt": "2026-09-20",
+      "releaseNotes": [
+        "Multi-profile support with isolated local data",
+        "Independent Play, Analysis, and Training workspaces",
+        "Manual analysis, Game Details, saved games, and review integration",
+        "Game History and Chess Library collections",
+        "Improved Game Review and puzzle training",
+        "English and Russian localization",
+        "Responsive desktop and mobile interface",
+        "Engine Lines, live evaluation, and board rendering improvements",
+        "Safe application update infrastructure"
+      ],
+      "packageUrl": "https://github.com/oleg-bakin/ChessTrainer-Releases/releases/download/v2.0.0/ChessTrainer-2.0.0.zip",
+      "packageSha256": "8900c3832a358a981699cefd203b204bb383075baaa6e0b78fd94bbdc9fa535f",
+      "minimumUpdaterVersion": "1.0.0"
+    }
+  ]
+}
