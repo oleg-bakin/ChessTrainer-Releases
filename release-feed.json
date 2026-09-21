@@ -18,7 +18,7 @@
         "Safe application update infrastructure"
       ],
       "packageUrl": "https://github.com/oleg-bakin/ChessTrainer-Releases/releases/download/v2.0.0/ChessTrainer-2.0.0.zip",
-      "packageSha256": "303fd28e4c7fbda7c62062b920b90929dd1171ebf8aa9fe3b24e09068cb2e1f9",
+      "packageSha256": "368920f9da7d3aafb10523520f626055b85cb01a9acd91a894686628a3a57c32",
       "minimumUpdaterVersion": "1.0.0"
     }
   ]
