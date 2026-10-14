@@ -1,16 +1,16 @@
 # ChessTrainer Releases
 
-This repository contains packaged ChessTrainer releases and public update
-metadata.
+Public Windows installers and update metadata for ChessTrainer.
 
-## Installation
+## Current Windows beta: 2.5.0
 
-1. Open the latest release.
-2. Download `ChessTrainer-2.0.0.zip`.
-3. Extract the ZIP to a normal folder.
-4. Double-click `Start_Chess_Trainer.bat`.
+Download the [Windows installer](https://github.com/oleg-bakin/ChessTrainer-Releases/releases/download/v2.5.0/ChessTrainer-Setup-2.5.0.exe), then follow Setup.
+If Setup asks for Microsoft Edge WebView2 Runtime, install that prerequisite and run Setup again.
 
-Future updates are available inside ChessTrainer under Settings > Updates.
+Already using the official installed 2.4 Brother Beta? Open **Settings → Check for Updates** to upgrade in place. No manual ZIP, uninstall or resource reconfiguration is required.
 
-Stockfish is a separate local component and is not included in the release
-package. Licensed opening books, including HIARCS, are not distributed here.
+Application files are installed in Program Files. Personal data remains in AppData. Registered external engines, licensed books and reference databases remain in their existing external locations, including Documents/ChessTrainer Resources.
+
+Stockfish binaries, HIARCS, Mega Database and personal data are not distributed here. The ZIP is for the existing portable update workflow; installed Desktop uses the installer through its updater.
+
+Version 2.5 remains a GitHub pre-release. Historical 2.4 releases, tags and packages are preserved.
