@@ -1,16 +1,11 @@
 # ChessTrainer Releases
 
-Public Windows installers and update metadata for ChessTrainer.
+Release records and update metadata for ChessTrainer, now called OB Chess.
 
-## Current Windows beta: 2.5.0
+## Downloads withdrawn
 
-Download the [Windows installer](https://github.com/oleg-bakin/ChessTrainer-Releases/releases/download/v2.5.0/ChessTrainer-Setup-2.5.0.exe), then follow Setup.
-If Setup asks for Microsoft Edge WebView2 Runtime, install that prerequisite and run Setup again.
+All ChessTrainer packages, versions 2.0 to 2.7, were withdrawn and are no longer offered. No replacement download is available here.
 
-Already using the official installed 2.4 Brother Beta? Open **Settings → Check for Updates** to upgrade in place. No manual ZIP, uninstall or resource reconfiguration is required.
+Withdrawing the files does not change copies that are already installed. In those versions, the update check offers no newer version.
 
-Application files are installed in Program Files. Personal data remains in AppData. Registered external engines, licensed books and reference databases remain in their existing external locations, including Documents/ChessTrainer Resources.
-
-Stockfish binaries, HIARCS, Mega Database and personal data are not distributed here. The ZIP is for the existing portable update workflow; installed Desktop uses the installer through its updater.
-
-Version 2.5 remains a GitHub pre-release. Historical 2.4 releases, tags and packages are preserved.
+The release notes and checksums stay available as a historical record.
